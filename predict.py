@@ -37,3 +37,4 @@ def load_model(model_path="best_model.joblib"):
       print("\nPrediction Probabilities:")
       print("Malignant:", output["probababilities"]["malignant"])
       print("Benign:", output["probabilities"]["benign"])
+
