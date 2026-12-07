@@ -1,4 +1,4 @@
-%%writefile main.yml
+
 name : Automated Model Training
 on :
  push :
